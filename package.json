@@ -5,9 +5,13 @@
   "main": "todo.js",
   "scripts": {
     "test": "jest",
-    "test:coverage": "jest --coverage --coverageReporters=text --coverageReporters=json-summary"
+    "test:coverage": "jest --coverage --coverageReporters=text --coverageReporters=json-summary",
+    "start": "node index.js"
   },
   "devDependencies": {
     "jest": "^29.7.0"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
   }
 }
