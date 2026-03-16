@@ -1,0 +1,13 @@
+{
+  "name": "todo-app",
+  "version": "1.0.0",
+  "description": "Todo List with tests and CI",
+  "main": "todo.js",
+  "scripts": {
+    "test": "jest",
+    "test:coverage": "jest --coverage --coverageReporters=text --coverageReporters=json-summary"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
